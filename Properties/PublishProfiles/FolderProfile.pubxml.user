@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\kasirBackend</_PublishTargetUrl>
+    <History>True|2025-02-04T14:34:42.4167151Z||;True|2025-02-04T21:24:04.9254908+07:00||;True|2025-02-04T21:19:30.6116790+07:00||;True|2025-02-04T18:56:50.6432788+07:00||;True|2025-01-21T20:23:28.7657446+07:00||;True|2025-01-21T20:07:47.3506432+07:00||;True|2025-01-21T20:03:04.4131672+07:00||;True|2025-01-21T19:46:55.7995064+07:00||;True|2025-01-21T19:44:17.5986718+07:00||;True|2025-01-18T14:36:43.2452541+07:00||;True|2025-01-18T11:05:30.3274924+07:00||;True|2025-01-18T10:45:54.7102720+07:00||;True|2025-01-17T22:47:06.6672507+07:00||;True|2025-01-17T21:55:37.3403014+07:00||;True|2025-01-15T21:09:28.5987811+07:00||;True|2025-01-15T19:34:53.1604614+07:00||;True|2025-01-15T15:39:50.1693708+07:00||;True|2025-01-14T20:04:28.1627711+07:00||;True|2025-01-14T09:39:31.6270357+07:00||;True|2025-01-14T09:37:05.9764990+07:00||;True|2025-01-08T11:04:30.8763071+07:00||;True|2025-01-08T10:57:23.5290663+07:00||;True|2025-01-08T10:48:35.3625740+07:00||;True|2025-01-08T10:29:36.4515446+07:00||;</History>
+    <LastFailureDetails />
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+  </PropertyGroup>
+  <ItemGroup>
+    <EFMigrations Include="Backend_Kasir.Database.KasirContext">
+      <Value>Data Source=LENOVO_LAPTOP\SQLEXPRESS%3bInitial Catalog=Kasir%3bIntegrated Security=True%3bTrust Server Certificate=True</Value>
+    </EFMigrations>
+  </ItemGroup>
+</Project>
